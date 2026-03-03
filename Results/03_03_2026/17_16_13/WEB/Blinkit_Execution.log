@@ -1,0 +1,109 @@
+2026-03-03 17:16:16,239 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Starting Blinkit application flow
+2026-03-03 17:16:16,766 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Created new Excel workbook at Results/03_03_2026/17_16_13/WEB/WEB_Results.xlsx
+2026-03-03 17:16:17,048 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Created new sheet 'Web_Results' in workbook at Results/03_03_2026/17_16_13/WEB/WEB_Results.xlsx
+2026-03-03 17:16:17,383 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Sheet Pincodes at in Input_Data/Pincode_And_SKU_Read.xlsx readed
+2026-03-03 17:16:17,384 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | List generated for column:Pincode
+2026-03-03 17:16:17,828 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Sheet SKUs at in Input_Data/Pincode_And_SKU_Read.xlsx readed
+2026-03-03 17:16:17,829 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | List generated for column:SKU
+2026-03-03 17:16:17,829 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Setting text on //input[@placeholder='search delivery location'] | Value: 560001
+2026-03-03 17:16:18,752 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Text set successfully on //input[@placeholder='search delivery location']
+2026-03-03 17:16:18,753 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //div[contains(@class,'address-container-v1')]/div[2]
+2026-03-03 17:16:19,491 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //div[contains(@class,'address-container-v1')]/div[2]
+2026-03-03 17:16:19,491 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | =====================Search for 560001=====================
+2026-03-03 17:16:19,491 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:20,581 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:20,582 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Setting text on //input[contains(@class,'SearchBarContainer__Input')] | Value: Shareat Foochka Millets Pani Puri
+2026-03-03 17:16:21,507 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Text set successfully on //input[contains(@class,'SearchBarContainer__Input')]
+2026-03-03 17:16:23,723 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Foochka Millets Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+ is clickable
+2026-03-03 17:16:23,723 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Foochka Millets Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+
+2026-03-03 17:16:23,889 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Foochka Millets Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+
+2026-03-03 17:16:24,589 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : //div[contains(text(),'Add to cart')] is clickable
+2026-03-03 17:16:24,589 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //div[contains(text(),'Add to cart')]
+2026-03-03 17:16:25,759 | WARNING | Blinkit_Execution_03_03_2026_17_16_13 | Selenium click failed, trying JS click: //div[contains(text(),'Add to cart')]
+2026-03-03 17:16:25,921 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | JS click successful: //div[contains(text(),'Add to cart')]
+2026-03-03 17:16:26,282 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Data written to sheet 'Web_Results' in workbook at Results/03_03_2026/17_16_13/WEB/WEB_Results.xlsx
+2026-03-03 17:16:26,282 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //span[contains(@class,'icon-minus')]
+2026-03-03 17:16:27,486 | WARNING | Blinkit_Execution_03_03_2026_17_16_13 | Selenium click failed, trying JS click: //span[contains(@class,'icon-minus')]
+2026-03-03 17:16:27,551 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | JS click successful: //span[contains(@class,'icon-minus')]
+2026-03-03 17:16:27,551 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:27,718 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:27,719 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Setting text on //input[contains(@class,'SearchBarContainer__Input')] | Value: Shareat Whole Wheat Foochka Pani Puri
+2026-03-03 17:16:28,173 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Text set successfully on //input[contains(@class,'SearchBarContainer__Input')]
+2026-03-03 17:16:31,423 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Whole Wheat Foochka Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+ is clickable
+2026-03-03 17:16:31,423 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Whole Wheat Foochka Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+
+2026-03-03 17:16:31,689 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Whole Wheat Foochka Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+
+2026-03-03 17:16:32,398 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : //div[contains(text(),'Add to cart')] is clickable
+2026-03-03 17:16:32,399 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //div[contains(text(),'Add to cart')]
+2026-03-03 17:16:33,516 | WARNING | Blinkit_Execution_03_03_2026_17_16_13 | Selenium click failed, trying JS click: //div[contains(text(),'Add to cart')]
+2026-03-03 17:16:33,642 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | JS click successful: //div[contains(text(),'Add to cart')]
+2026-03-03 17:16:34,009 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Data written to sheet 'Web_Results' in workbook at Results/03_03_2026/17_16_13/WEB/WEB_Results.xlsx
+2026-03-03 17:16:34,010 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //span[contains(@class,'icon-minus')]
+2026-03-03 17:16:35,189 | WARNING | Blinkit_Execution_03_03_2026_17_16_13 | Selenium click failed, trying JS click: //span[contains(@class,'icon-minus')]
+2026-03-03 17:16:35,411 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | JS click successful: //span[contains(@class,'icon-minus')]
+2026-03-03 17:16:35,412 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:36,154 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:36,155 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //a[contains(@class,'BlinkitLogo__LogoContainer')]
+2026-03-03 17:16:36,718 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //a[contains(@class,'BlinkitLogo__LogoContainer')]
+2026-03-03 17:16:36,718 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //div[contains(@class,'LocationBar__Container')]
+2026-03-03 17:16:37,115 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //div[contains(@class,'LocationBar__Container')]
+2026-03-03 17:16:37,116 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Setting text on //input[@placeholder='search delivery location'] | Value: 560002
+2026-03-03 17:16:37,291 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Text set successfully on //input[@placeholder='search delivery location']
+2026-03-03 17:16:37,291 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //div[contains(@class,'address-container-v1')]/div[2]
+2026-03-03 17:16:37,954 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //div[contains(@class,'address-container-v1')]/div[2]
+2026-03-03 17:16:37,954 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | =====================Search for 560002=====================
+2026-03-03 17:16:37,954 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:39,040 | WARNING | Blinkit_Execution_03_03_2026_17_16_13 | Selenium click failed, trying JS click: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:39,173 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | JS click successful: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:39,174 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Setting text on //input[contains(@class,'SearchBarContainer__Input')] | Value: Shareat Foochka Millets Pani Puri
+2026-03-03 17:16:39,572 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Text set successfully on //input[contains(@class,'SearchBarContainer__Input')]
+2026-03-03 17:16:41,649 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Foochka Millets Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+ is clickable
+2026-03-03 17:16:41,649 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Foochka Millets Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+
+2026-03-03 17:16:41,786 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Foochka Millets Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+
+2026-03-03 17:16:52,156 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : //div[contains(text(),'Add to cart')] is not clickable
+2026-03-03 17:16:52,411 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Data written to sheet 'Web_Results' in workbook at Results/03_03_2026/17_16_13/WEB/WEB_Results.xlsx
+2026-03-03 17:16:52,411 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Attempting click on: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:52,600 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Click successful: //a[contains(@class,'SearchBar__Button')]
+2026-03-03 17:16:52,600 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Setting text on //input[contains(@class,'SearchBarContainer__Input')] | Value: Shareat Whole Wheat Foochka Pani Puri
+2026-03-03 17:16:53,029 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Text set successfully on //input[contains(@class,'SearchBarContainer__Input')]
+2026-03-03 17:17:05,386 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Element : 
+//div[contains(@class,'tw-flex-col')]
+[.//div[contains(normalize-space(),'Shareat Whole Wheat Foochka Pani Puri')]
+ and .//div[contains(normalize-space(),'200 g')]]
+ is not clickable
+2026-03-03 17:17:05,557 | INFO | Blinkit_Execution_03_03_2026_17_16_13 | Data written to sheet 'Web_Results' in workbook at Results/03_03_2026/17_16_13/WEB/WEB_Results.xlsx

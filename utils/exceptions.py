@@ -1,0 +1,2 @@
+class AutomationException(Exception):
+    pass
